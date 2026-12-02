@@ -7,10 +7,23 @@
 
   function lock(on) { document.body.classList.toggle('is-locked', on); if (overlay) overlay.hidden = !on; }
 
+  var FOCUSABLE = 'a[href], button:not([disabled]), input:not([disabled]), select, textarea, [tabindex]:not([tabindex="-1"])';
   function trapFocus(el) {
-    var f = el.querySelectorAll('a[href], button:not([disabled]), input:not([disabled]), select, textarea, [tabindex]:not([tabindex="-1"])');
+    var f = el.querySelectorAll(FOCUSABLE);
     if (f.length) f[0].focus();
   }
+  /* Keep Tab / Shift+Tab inside an open menu or cart drawer */
+  document.addEventListener('keydown', function (e) {
+    if (e.key !== 'Tab') return;
+    var el = document.querySelector('.drawer.is-open, .mobile-menu.is-open');
+    if (!el) return;
+    var f = Array.prototype.filter.call(el.querySelectorAll(FOCUSABLE), function (n) { return n.offsetParent !== null; });
+    if (!f.length) return;
+    var first = f[0], last = f[f.length - 1];
+    if (!el.contains(document.activeElement)) { e.preventDefault(); first.focus(); }
+    else if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+    else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+  });
 
   /* ---------- Panels: mobile menu + cart drawer ---------- */
   function openPanel(el) {
@@ -61,6 +74,7 @@
 
   function updateCount(count) {
     document.querySelectorAll('[data-cart-count]').forEach(function (el) { el.textContent = count; });
+    document.querySelectorAll('.site-header__cart').forEach(function (el) { el.setAttribute('aria-label', 'Bag, ' + count + ' items'); });
   }
 
   function renderSections(sections) {
@@ -98,6 +112,7 @@
   }
 
   function addToCart(items, btn, errEl) {
+    if (btn && btn.classList.contains('is-loading')) return Promise.resolve();
     if (btn) { btn.classList.add('is-loading'); btn.setAttribute('aria-disabled', 'true'); }
     if (errEl) errEl.textContent = '';
     return cartRequest(window.HT.routes.cartAdd + '.js', { items: items })

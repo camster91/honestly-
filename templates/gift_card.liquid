@@ -10,7 +10,7 @@
 </head>
 <body>
   <main class="o1-page"><div class="o1-page__inner" style="max-width: 640px; text-align: center;">
-    <img src="{{ 'ht-badge.svg' | asset_url }}" alt="{{ shop.name | escape }}" width="160" height="92" style="margin: 0 auto 24px; background: var(--ht-blue); padding: 16px; border-radius: 12px;">
+    <img src="{{ 'ht-badge.svg' | asset_url }}" alt="{{ shop.name | escape }}" width="160" height="92" style="margin: 0 auto 24px; background: var(--blue); padding: 16px; border-radius: 12px;">
     <h1 class="hh o1-page__title">Your gift card</h1>
     <p class="body-lg" style="margin: 16px 0;">{{ gift_card.balance | money }}{% if gift_card.enabled == false or gift_card.expired %} · Expired or disabled{% endif %}</p>
     <p style="font-family: monospace; font-size: 22px; letter-spacing: .1em;">{{ gift_card.code | format_code }}</p>

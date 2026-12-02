@@ -21,7 +21,9 @@
   assign use_order = false
   if collection.handle == 'all' and section.settings.order != blank
     if collection.sort_by == blank or collection.sort_by == 'manual'
-      assign use_order = true
+      if paginate.current_page == 1
+        assign use_order = true
+      endif
     endif
   endif
   assign shown_count = collection.products_count

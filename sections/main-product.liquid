@@ -81,13 +81,13 @@
       {%- form 'product', product, data-product-form: '', novalidate: 'novalidate' -%}
         <input type="hidden" name="id" value="{{ current_variant.id }}">
         {%- if product.has_only_default_variant -%}
-          {%- if variety != blank -%}
+          {%- if variety != blank and is_rice -%}
             {%- liquid
               assign single = nil
               assign multi = nil
               for p in collections.all.products
                 assign pt = p.title | downcase
-                if pt contains variety and p.available
+                if pt contains variety and pt contains 'rice' and p.available
                   if pt contains 'pack of' or pt contains 'multipack'
                     if multi == nil
                       assign multi = p
