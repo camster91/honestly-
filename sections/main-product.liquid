@@ -9,6 +9,9 @@
   elsif t contains 'white'
     assign variety = 'white'
   endif
+  if t contains 'bundle' or t contains 'variety'
+    assign variety = ''
+  endif
   assign is_multi = false
   if t contains 'pack of' or t contains 'multipack'
     assign is_multi = true
