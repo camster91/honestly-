@@ -58,3 +58,12 @@ html body #SortBy { min-height: 24px; }
   html body .o1-socials__sticker { bottom: calc(-10 * var(--u)); }
   html body .o1-footer__wordmark { margin: calc(10 * var(--u)) calc(-20 * var(--u)) calc(34 * var(--u)); }
 }
+
+/* r8: full-site review */
+/* Merch (non-rice) product photos fill the image box instead of shrinking into the rice-bag frame. */
+html body .o1-pdp__main--photo img { left: 0 !important; top: 0 !important; width: 100% !important; height: 100% !important; object-fit: cover; mix-blend-mode: normal; }
+@media (max-width: 749px) {
+  html body .o1-pdp__main--photo { height: auto !important; aspect-ratio: 1; }
+  /* Recipe names stay centered on phones even when they fit on one line. */
+  html body .o1-recipe__name { display: flex; justify-content: center; text-align: center; }
+}
