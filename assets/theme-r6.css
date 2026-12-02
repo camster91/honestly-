@@ -44,3 +44,17 @@ html body #SortBy { min-height: 24px; }
   html body .o1-pdp__pack small, html body .o1-pdp__trust li, html body .o1-prod__dot,
   html body .o1-ct__note, html body .o1-ct__note a, html body .o1-faqp__capsule, html body .o1-faqp__kicker { font-size: 11px !important; }
 }
+
+/* r7: Ethan review (Dec 2) */
+/* Desktop: HEB and social Texas stickers sit higher so the full outline shows; footer wordmark gets its own yellow strip (equal space above and below). */
+@media (min-width: 750px) {
+  html body .o1-hero__sticker { top: calc(524 * var(--u)); }
+  html body .o1-socials__sticker { top: calc(132 * var(--u)); }
+  html body .o1-footer { height: calc(596 * var(--u)); }
+  html body .o1-footer__wordmark { top: calc(328 * var(--u)); height: calc(232 * var(--u)); }
+}
+@media (max-width: 749px) {
+  html body .o1-hero__sticker { top: calc(510 * var(--u)) !important; }
+  html body .o1-socials__sticker { bottom: calc(-10 * var(--u)); }
+  html body .o1-footer__wordmark { margin: calc(10 * var(--u)) calc(-20 * var(--u)) calc(34 * var(--u)); }
+}

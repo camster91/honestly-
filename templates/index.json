@@ -77,7 +77,7 @@
         "c1": {
           "type": "card",
           "settings": {
-            "text": "Honestly Texas wants you to know where your food comes from by tracing a farm to fork supply food chain.",
+            "text": "We want you to know where your food comes from by tracing a farm to fork supply food chain.",
             "title": "Honestly\nSafe.",
             "icon": "safe"
           }
@@ -85,7 +85,7 @@
         "c2": {
           "type": "card",
           "settings": {
-            "text": "Honestly Texas farmers work to reduce the water used to grow rice, and in the off season promote wildlife habitat.",
+            "text": "Our farmers work to reduce the water used to grow rice, and in the off season promote wildlife habitat.",
             "title": "Honestly\nSustainable.",
             "icon": "sustainable"
           }
@@ -93,7 +93,7 @@
         "c3": {
           "type": "card",
           "settings": {
-            "text": "Honestly Texas growers are in Texas. The rice is dried, milled, and packaged in Texas. We are Honestly Texas.",
+            "text": "Our growers are in Texas. Our rice is dried, milled, and packaged in Texas. We are Honestly Texas.",
             "title": "Honestly\nTexas.",
             "icon": "texas"
           }
