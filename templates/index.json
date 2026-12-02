@@ -28,7 +28,7 @@
           "type": "product",
           "settings": {
             "product": "enriched-long-grain-white-rice-2lb",
-            "label": "Long\nGrain",
+            "label": "Long Grain\nWhite",
             "color": "#fff0a4",
             "text_color": "#003da6",
             "big_label": true,
@@ -65,7 +65,7 @@
       "settings": {
         "layout": "singles",
         "title": "Shop our rice",
-        "text": "Texas-grown long grain white, long grain brown and jasmine rice. Dried, milled and packed in Brookshire, then straight to your table.",
+        "text": "Texas-grown long grain white, long grain brown, and jasmine rice. Dried, milled, and packed in Brookshire, then straight to your table.",
         "show_star": false,
         "button_label": "Shop Our Rice",
         "button_action": "link"
@@ -85,7 +85,7 @@
         "c2": {
           "type": "card",
           "settings": {
-            "text": "Our farmers work to reduce the water used to grow rice, and in the off season promote wildlife habitat.",
+            "text": "Our farmers work to reduce the water used to grow rice, and in the off-season promote wildlife habitat.",
             "title": "Honestly\nSustainable.",
             "icon": "sustainable"
           }
@@ -150,10 +150,10 @@
       ],
       "settings": {
         "layout": "multis",
-        "title": "Shop our multi packs",
+        "title": "Shop our multipacks",
         "text": "Stock the pantry with three 2 lb bags of your favorite, or try all three varieties in one pack.",
         "show_star": true,
-        "button_label": "Add To Cart",
+        "button_label": "Add to bag",
         "button_action": "cart"
       }
     },
@@ -200,7 +200,7 @@
         "title": "What's for\ndinner tonight?",
         "more_label": "Find more delicious recipes at USARice.com",
         "more_url": "https://www.usarice.com/thinkrice/recipes",
-        "button_label": "Add To Cart"
+        "button_label": "Add to bag"
       }
     },
     "farmers": {
@@ -215,7 +215,7 @@
       "type": "o1-feature",
       "settings": {
         "title": "Good rice.\nEvery day.",
-        "text": "<p>From a quick weeknight side to the main event, Honestly Texas rice cooks up light, fluffy and full of flavor.</p>"
+        "text": "<p>From a quick weeknight side to the main event, our rice cooks up light, fluffy, and full of flavor.</p>"
       }
     },
     "socials": {

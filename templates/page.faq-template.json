@@ -15,7 +15,7 @@
         "q1": {
           "type": "question",
           "settings": {
-            "question": "Where is Honestly Texas rice grown?",
+            "question": "Where is your rice grown?",
             "answer": "<p>Our rice is grown in Texas, with local growers at the heart of our story.</p>"
           }
         },
@@ -23,7 +23,7 @@
           "type": "question",
           "settings": {
             "question": "What varieties of rice do you offer?",
-            "answer": "<p>Explore long grain enriched white rice, long grain brown rice, jasmine rice and our multipacks and variety bundle.</p>"
+            "answer": "<p>Explore long grain enriched white rice, long grain brown rice, and jasmine rice, plus multipacks and a variety bundle.</p>"
           }
         },
         "q3": {
@@ -36,7 +36,7 @@
         "q4": {
           "type": "question",
           "settings": {
-            "question": "Where can I buy Honestly Texas rice?",
+            "question": "Where can I buy your rice?",
             "answer": "<p>Shop online any time right here. For stores near you, contact us and we’ll point you in the right direction.</p>"
           }
         },
@@ -51,14 +51,14 @@
           "type": "question",
           "settings": {
             "question": "Can I purchase multipacks?",
-            "answer": "<p>Yes. Our shop includes 3-packs of each variety and a variety bundle with one bag each of enriched white, brown and jasmine.</p>"
+            "answer": "<p>Yes. Our shop includes 3-packs of each variety and a variety bundle with one bag each of enriched white, brown, and jasmine.</p>"
           }
         },
         "q7": {
           "type": "question",
           "settings": {
             "question": "Is your rice grown and packaged in Texas?",
-            "answer": "<p>Yes. Our rice is grown, dried, milled and packaged in Texas.</p>"
+            "answer": "<p>Yes. Our rice is grown, dried, milled, and packaged in Texas.</p>"
           }
         },
         "q8": {

@@ -37,6 +37,7 @@
         {%- if shop.privacy_policy -%}<a href="{{ shop.privacy_policy.url }}">Privacy</a>{%- endif -%}
         {%- if shop.terms_of_service -%}<a href="{{ shop.terms_of_service.url }}">Terms</a>{%- endif -%}
         {%- if shop.refund_policy -%}<a href="{{ shop.refund_policy.url }}">Refunds</a>{%- endif -%}
+        {%- if shop.shipping_policy -%}<a href="{{ shop.shipping_policy.url }}">Shipping</a>{%- endif -%}
       </div>
       <img class="o1__abs o1-footer__wordmark" src="{{ 'ht-wordmark-3d.svg' | asset_url }}" alt="" width="1363" height="232" loading="lazy">
     </div>
@@ -50,7 +51,7 @@
   "settings": [
     { "type": "checkbox", "id": "show_band", "label": "Show pattern band above footer", "default": true },
     { "type": "link_list", "id": "menu", "label": "Menu" },
-    { "type": "text", "id": "text_1", "label": "Text above email", "default": "Recipes, rice stories and news from home." },
+    { "type": "text", "id": "text_1", "label": "Text above email", "default": "Recipes, rice stories, and news from home." },
     { "type": "text", "id": "text_2", "label": "Text below email", "default": "No spam. Just good rice." },
     { "type": "text", "id": "success", "label": "Signup success message", "default": "Thanks! You're on the list." }
   ]
