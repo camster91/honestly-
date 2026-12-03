@@ -16,7 +16,7 @@
         </details>
       {%- endfor -%}
     </div>
-    <p class="rte" data-faq-empty hidden style="margin-top:24px">No answers match that search. <a href="/pages/contact">Ask us directly</a>.</p>
+    <p class="rte" data-faq-empty role="status" hidden style="margin-top:24px">No answers match that search. <a href="/pages/contact">Ask us directly</a>.</p>
     {%- if page.content != blank -%}<div class="rte" style="margin-top: 48px;">{{ page.content }}</div>{%- endif -%}
   </div>
 </section>

@@ -8,7 +8,6 @@
 
 /* Brand fonts. Upload the licensed files to /assets with these names and they
    load automatically; until then the fallbacks below are used. */
-@font-face { font-family: 'Hamburg Hand'; src: url('HamburgHand-Bold.woff2') format('woff2'); font-weight: 700; font-display: swap; }
 
 :root {
   --u: min(1px, calc(100vw / 1440));

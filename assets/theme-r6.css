@@ -67,3 +67,10 @@ html body .o1-pdp__main--photo img { left: 0 !important; top: 0 !important; widt
   /* Recipe names stay centered on phones even when they fit on one line. */
   html body .o1-recipe__name { display: flex; justify-content: center; text-align: center; }
 }
+
+/* r9: accessibility review */
+/* Focus ring visible on the blue header (red ring was too faint there). */
+html body .site-header :focus-visible { outline: 3px solid #fffde9; outline-offset: 3px; box-shadow: 0 0 0 6px #c10230; }
+/* Footer email: clear keyboard focus ring, placeholder stays readable. */
+html body .o1-footer__field:focus-within { outline: 3px solid var(--red); outline-offset: 3px; }
+html body .o1-footer__field input:focus::placeholder { opacity: .6; }

@@ -57,7 +57,7 @@
               {% if media.aspect_ratio < 1.25 %}data-photo{% endif %}
               aria-current="{% if media.id == first.id %}true{% else %}false{% endif %}"
               aria-label="Show image {{ forloop.index }}">
-              {{ media | image_url: width: 420 | image_tag: loading: 'lazy', alt: '' }}
+              {{ media | image_url: width: 420 | image_tag: loading: 'lazy', alt: '', widths: '180, 240, 360, 420', sizes: '(min-width: 750px) 180px, 30vw' }}
             </button>
           </li>
         {%- endfor -%}
