@@ -74,3 +74,14 @@ html body .site-header :focus-visible { outline: 3px solid #fffde9; outline-offs
 /* Footer email: clear keyboard focus ring, placeholder stays readable. */
 html body .o1-footer__field:focus-within { outline: 3px solid var(--red); outline-offset: 3px; }
 html body .o1-footer__field input:focus::placeholder { opacity: .6; }
+
+/* r10: wide-screen + tablet layout review */
+/* Hero photo always reaches both edges on very wide screens (2080px+). */
+@media (min-width: 2078px) {
+  html body .o1-hero__bg { left: 0 !important; width: 100% !important; }
+}
+/* Tablet (750–1023): social Texas sticker no longer half-hidden behind the band; recipe names centered. */
+@media (min-width: 750px) and (max-width: 1023px) {
+  html body .o1-socials__sticker { bottom: calc(-10 * var(--u)) !important; }
+  html body .o1-recipe__name { display: flex; justify-content: center; text-align: center; }
+}
