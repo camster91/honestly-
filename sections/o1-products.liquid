@@ -1,7 +1,7 @@
 <section class="o1 o1-products o1-products--{{ section.settings.layout }}" aria-labelledby="Prod-{{ section.id }}">
   <div class="o1__canvas">
     <h2 class="o1-title" id="Prod-{{ section.id }}">{{ section.settings.title }}</h2>
-    {%- if section.settings.text != blank -%}<p class="o1-lead">{{ section.settings.text }}</p>{%- endif -%}
+    {%- if section.settings.text != blank -%}<p class="o1-lead">{{ section.settings.text | replace: 'Texas', '<span class="o1-keepcase">Texas</span>' | replace: 'Brookshire', '<span class="o1-keepcase">Brookshire</span>' }}</p>{%- endif -%}
     {%- for block in section.blocks -%}
       {%- assign p = block.settings.product -%}
       <div class="o1-prod reveal" {{ block.shopify_attributes }}>

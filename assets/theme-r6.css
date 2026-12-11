@@ -85,3 +85,14 @@ html body .o1-footer__field input:focus::placeholder { opacity: .6; }
   html body .o1-socials__sticker { bottom: calc(-10 * var(--u)) !important; }
   html body .o1-recipe__name { display: flex; justify-content: center; text-align: center; }
 }
+
+/* r9: Ethan review (Dec 11) */
+/* "Shop our rice" lead text is styled lowercase; keep Texas and Brookshire capitalized. */
+html body .o1-lead .o1-keepcase { text-transform: none; }
+/* Footer: one more full block of yellow under the Honestly Texas wordmark so the Y is never cut off. */
+@media (min-width: 750px) {
+  html body .o1-footer { height: calc(716 * var(--u)); }
+}
+@media (max-width: 749px) {
+  html body .o1-footer__wordmark { margin-bottom: calc(90 * var(--u)) !important; }
+}
