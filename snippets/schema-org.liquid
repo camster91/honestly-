@@ -1,4 +1,17 @@
-{%- if request.page_type == 'index' -%}
+{%- capture search_target -%}{{ request.origin }}{{ routes.search_url }}?q={search_term_string}{%- endcapture -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": {{ shop.name | json }},
+  "url": {{ request.origin | json }},
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": {{ search_target | json }},
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -7,10 +20,11 @@
   "url": {{ request.origin | json }},
   "logo": {{ 'ht-badge.svg' | asset_url | prepend: 'https:' | json }},
   "description": {{ shop.description | default: 'Rice grown in Texas and milled in Brookshire, TX.' | json }},
-  "address": { "@type": "PostalAddress", "addressLocality": "Brookshire", "addressRegion": "TX", "addressCountry": "US" }
+  "address": { "@type": "PostalAddress", "addressLocality": "Brookshire", "addressRegion": "TX", "addressCountry": "US" },
+  "sameAs": ["https://www.facebook.com/people/Honestly-Texas/100079234789334/", "https://www.instagram.com/honestlytexasrice/"]
 }
 </script>
-{%- elsif request.page_type == 'product' -%}
+{%- if request.page_type == 'product' -%}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org/",
