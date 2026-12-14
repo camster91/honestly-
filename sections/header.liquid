@@ -25,6 +25,13 @@
       {%- endif -%}
     </a>
 
+    <div class="site-header__tools">
+      <a href="{{ routes.search_url }}" class="site-header__tool" aria-label="Search">Search</a>
+      {%- if shop.customer_accounts_enabled -%}
+        <a href="{{ routes.account_url }}" class="site-header__tool" aria-label="{% if customer %}Account{% else %}Log in{% endif %}">{% if customer %}Account{% else %}Log in{% endif %}</a>
+      {%- endif -%}
+    </div>
+
     <a href="{{ routes.cart_url }}" class="site-header__cart" data-open-cart aria-controls="CartDrawer" aria-expanded="false" aria-label="Bag, {{ cart.item_count }} items">
       <span>(<span data-cart-count>{{ cart.item_count }}</span>)</span>
       <img src="{{ 'ht-cart.svg' | asset_url }}" alt="" width="33" height="33">
@@ -47,6 +54,8 @@
       <a href="{{ section.settings.faq_url | default: '/pages/frequently-asked-questions' }}">FAQ</a>
       <a href="{{ section.settings.contact_url | default: '/pages/contact' }}">Contact</a>
     {%- endif -%}
+    <a href="{{ routes.search_url }}">Search</a>
+    {%- if shop.customer_accounts_enabled -%}<a href="{{ routes.account_url }}">{% if customer %}Account{% else %}Log in{% endif %}</a>{%- endif -%}
   </nav>
   <div class="band mobile-menu__band"><img src="{{ 'ht-band.svg' | asset_url }}" alt="" width="1440" height="202" loading="lazy"></div>
 </div>
