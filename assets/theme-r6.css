@@ -108,3 +108,9 @@ html body .o1-lead .o1-keepcase { text-transform: none; }
 @media (max-width: 749px) {
   html body .site-header__tools { display: none; }
 }
+
+/* r8: phone menu sits above the dim overlay; colour choices sized evenly; add button keeps caps */
+.mobile-menu { z-index: 260; }
+html body .o1-pdp__packs input[type="radio"] + label.o1-pdp__pack { flex: none; width: calc(258 * var(--u)); height: calc(82 * var(--u)); border-radius: calc(10 * var(--u)); padding: 0 calc(20 * var(--u)); }
+@media (max-width: 749px) { html body .o1-pdp__packs input[type="radio"] + label.o1-pdp__pack { flex: 1 1 0; width: auto; height: calc(64 * var(--u)); padding: 0 calc(12 * var(--u)); } }
+html body [data-add-button] { text-transform: uppercase; }
