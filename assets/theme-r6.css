@@ -114,3 +114,4 @@ html body .o1-lead .o1-keepcase { text-transform: none; }
 html body .o1-pdp__packs input[type="radio"] + label.o1-pdp__pack { flex: none; width: calc(258 * var(--u)); height: calc(82 * var(--u)); border-radius: calc(10 * var(--u)); padding: 0 calc(20 * var(--u)); }
 @media (max-width: 749px) { html body .o1-pdp__packs input[type="radio"] + label.o1-pdp__pack { flex: 1 1 0; width: auto; height: calc(64 * var(--u)); padding: 0 calc(12 * var(--u)); } }
 html body [data-add-button] { text-transform: uppercase; }
+@media (max-width: 749px) { html body .o1-pdp__packs input[type="radio"] + label.o1-pdp__pack { font-size: max(13px, calc(14 * var(--u))); } }
