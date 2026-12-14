@@ -96,3 +96,15 @@ html body .o1-lead .o1-keepcase { text-transform: none; }
 @media (max-width: 749px) {
   html body .o1-footer__wordmark { margin-bottom: calc(90 * var(--u)) !important; }
 }
+
+
+/* Header search + account, footer socials, dynamic checkout (Dec 14) */
+.site-header__tools { position: absolute; left: calc(1110 * var(--u)); top: calc(33 * var(--u)); height: calc(80 * var(--u)); display: flex; align-items: center; gap: calc(28 * var(--u)); }
+.site-header__tool { font-family: var(--font-hh); font-weight: 700; text-transform: uppercase; font-size: calc(calc(20 * var(--u)) * var(--hh)); letter-spacing: -0.01em; color: var(--ivory); text-decoration: none; }
+.site-header__tool:hover { text-decoration: underline; text-underline-offset: calc(6 * var(--u)); text-decoration-thickness: 2px; }
+.o1-pdp__dynamic { margin-top: 12px; }
+.o1-pdp__dynamic .shopify-payment-button__button { border-radius: 999px; min-height: 48px; }
+.o1-pdp__dynamic .shopify-payment-button__more-options { color: var(--navy); }
+@media (max-width: 749px) {
+  html body .site-header__tools { display: none; }
+}
