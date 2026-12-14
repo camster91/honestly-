@@ -137,6 +137,7 @@
             {%- if current_variant.available -%}ADD TO BAG &nbsp;→{%- else -%}SOLD OUT{%- endif -%}
           </button>
         </div>
+        <div class="o1-pdp__dynamic">{{ form | payment_button }}</div>
         <p class="o1-pdp__error" data-form-error role="alert"></p>
       {%- endform -%}
       {%- if section.settings.shipping != blank -%}<p class="o1-pdp__ship">{{ section.settings.shipping }}</p>{%- endif -%}
