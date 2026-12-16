@@ -8,10 +8,10 @@
   assign t = product.title | downcase
   assign out = ''
   if t contains 'bundle' or t contains 'variety'
-    assign out = 'ht-o1-multi-variety'
+    assign out = 'ht-o1-multi-variety-flat'
   elsif t contains 'pack of' or t contains 'multipack'
     if t contains 'jasmine'
-      assign out = 'ht-o1-multi-jasmine'
+      assign out = 'ht-o1-multi-jasmine-flat'
     elsif t contains 'brown'
       assign out = 'ht-o1-multi-brown'
     elsif t contains 'white'
@@ -26,8 +26,8 @@
       assign out = 'ht-o1-pack-white'
     endif
   endif
-  if out == 'ht-o1-multi-white'
-    echo 'ht-o1-multi-white.webp' | file_url
+  if out == 'ht-o1-multi-white' or out contains '-flat'
+    echo out | append: '.webp' | file_url
   elsif out != blank
     echo out | append: '.webp' | asset_url
   endif
