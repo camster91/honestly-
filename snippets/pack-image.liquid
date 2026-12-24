@@ -19,14 +19,14 @@
     endif
   elsif t contains 'rice'
     if t contains 'jasmine'
-      assign out = 'ht-o1-pack-jasmine'
+      assign out = 'honestly-texas-jasmine-rice-2lb-bag'
     elsif t contains 'brown'
-      assign out = 'ht-o1-pack-brown'
+      assign out = 'honestly-texas-long-grain-brown-rice-2lb-bag'
     elsif t contains 'white'
-      assign out = 'ht-o1-pack-white'
+      assign out = 'honestly-texas-long-grain-white-rice-2lb-bag'
     endif
   endif
-  if out == 'ht-o1-multi-white' or out contains '-flat'
+  if out == 'ht-o1-multi-white' or out contains '-flat' or out contains '-2lb-bag'
     echo out | append: '.webp' | file_url
   elsif out != blank
     echo out | append: '.webp' | asset_url
